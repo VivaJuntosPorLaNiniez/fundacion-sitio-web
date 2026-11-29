@@ -7,10 +7,10 @@ export default function Slider() {
 
   // Array de imágenes del slider
   const slides = [
-    '/slider/baner1.png',
-    '/slider/baner2.png',
-    '/slider/baner3.png',
-    '/slider/baner4.png',
+    '/slider/banner2.jpg',
+    '/slider/baner2.jpg',
+    '/slider/baner3.jpg',
+    '/slider/baner4.jpg',
   ];
 
   // Auto-cambiar imagen cada 5 segundos

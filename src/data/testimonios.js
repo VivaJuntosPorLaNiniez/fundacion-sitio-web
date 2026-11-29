@@ -1,27 +1,27 @@
 export const testimonios = [
 	{
-		id: 'bienestar-integral',
-		nombre: 'Bienestar y desarrollo integral',
+		id: 'niñez-protegida',
+		nombre: 'Niñez empoderada y protegida',
 		descripcion:
-			'Promoción de los derechos y del desarrollo integral de niñas, niños, adolescentes y sus familias.',
+			'Fortalecemos las capacidades de niñas, niños y adolescentes para que conozcan sus derechos, desarrollen habilidades para la vida y se conviertan agentes de cambio dentro de sus comunidades.',
 		objetivo:
 			'Contribuir al bienestar de la niñez y adolescencia mediante acciones participativas que promuevan sus derechos.',
-		img_portada: '/portadas/ninas.jpg',
+		img_portada: '/portadas/historia1.jpg',
 		terminado: false,
 		informacionEjemplo: true,
 		objetivosespecificos: [
-			{ descripcion: 'Promover el conocimiento y ejercicio de los derechos de la niñez y adolescencia.' },
-			{ descripcion: 'Impulsar espacios seguros, inclusivos y participativos para su desarrollo.' },
+			{ descripcion: '.' },
+			{ descripcion: '.' },
+			{descripcion: '.' },
 		],
 	},
 	{
-		id: 'participacion-comunitaria',
-		nombre: 'Participación y liderazgo comunitario',
+		id: 'familias-fortalecidas',
+		nombre: 'Familias fortalecidas para construir mejores oportunidades',
 		descripcion:
-			'Fortalecimiento de la participación de niñas, niños, adolescentes y comunidades en iniciativas para su bienestar.',
-		objetivo:
-			'Fomentar la participación y el protagonismo de la niñez y adolescencia en sus comunidades.',
-		img_portada: '/portadas/ninas.jpg',
+			'Acompañamos a familias mediante procesos de formación, fortalecimiento de capacidades y acceso a oportunidades que contribuyen a mejorar su bienestar y resilencia.',
+	
+		img_portada: '/portadas/historia2.jpg',
 		terminado: false,
 		informacionEjemplo: true,
 		objetivosespecificos: [
@@ -30,13 +30,13 @@ export const testimonios = [
 		].map((descripcion) => ({ descripcion })),
 	},
 	{
-		id: 'desarrollo-familiar',
-		nombre: 'Desarrollo social y económico familiar',
+		id: 'derecho-identidad',
+		nombre: 'Derechos que abren puertas al futuro',
 		descripcion:
-			'Acciones orientadas al desarrollo social y económico de las familias, con énfasis en la sostenibilidad y la inclusión.',
+			'Promovemos el acceso a la identidad legal como un paso fundamental para que niñas, niños y adolescentes puedan ejercer plenamente sus derechos y acceder a servicios esenciales.',
 		objetivo:
 			'Contribuir al desarrollo de las familias mediante iniciativas sociales y económicas sostenibles.',
-		img_portada: '/portadas/ninas.jpg',
+		img_portada: '/portadas/historia3.jpg',
 		terminado: false,
 		informacionEjemplo: true,
 		objetivosespecificos: [

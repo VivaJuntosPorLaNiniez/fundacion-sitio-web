@@ -23,7 +23,7 @@ export default function Navbar() {
         <header className="fixed inset-x-0 top-0 z-50 w-full">
             <div className="overflow-visible border-b border-white/70 bg-white/80 shadow-[0_20px_60px_rgba(15,23,42,0.12)] backdrop-blur-xl">
                 <div className="h-1 w-full bg-linear-to-r from-[#2c439c] via-[#82c341] to-[#ee2e2b]" />
-                <div className="navbar min-h-19 px-4 sm:px-6 lg:px-8">
+                <div className="navbar relative min-h-19 px-4 sm:px-6 lg:px-8">
                     <div className="navbar-start gap-3">
                         <div className="dropdown lg:hidden">
                             <label
@@ -34,6 +34,11 @@ export default function Navbar() {
                                 <Menu className="h-5 w-5" aria-hidden="true" />
                             </label>
                             <ul tabIndex={0} className="menu menu-sm dropdown-content z-50 mt-1 w-72 rounded-3xl border border-white/60 bg-white/95 p-3 shadow-[0_20px_60px_rgba(15,23,42,0.14)] backdrop-blur-xl">
+                                <li>
+                                    <Link className={menuItemClass} href="/que-hacemos">
+                                        Qué hacemos
+                                    </Link>
+                                </li>
                                 <li>
                                     <details>
                                         <summary className="rounded-2xl px-4 py-3 text-sm font-semibold text-slate-900 hover:bg-[#f5ec3f] hover:text-slate-950">
@@ -49,11 +54,6 @@ export default function Navbar() {
                                             ))}
                                         </ul>
                                     </details>
-                                </li>
-                                <li>
-                                    <Link className={menuItemClass} href="/que-hacemos">
-                                        ¿Qué hacemos?
-                                    </Link>
                                 </li>
                                 <li>
                                     <Link className={menuItemClass} href="/nuestro-impacto">
@@ -92,8 +92,16 @@ export default function Navbar() {
                         </Link>
                     </div>
 
-                    <div className="navbar-center hidden lg:flex">
-                        <ul className="flex items-center gap-2">
+                    <div className="navbar-center absolute left-1/2 hidden -translate-x-1/2 lg:flex">
+                        <ul className="flex items-center justify-center gap-2">
+                            <li>
+                                <Link
+                                    className="inline-flex items-center rounded-full px-4 py-2.5 text-[0.95rem] font-semibold text-slate-800 transition duration-200 hover:bg-[#f5ec3f] hover:text-slate-950"
+                                    href="/que-hacemos"
+                                >
+                                    Qué hacemos
+                                </Link>
+                            </li>
                             {primarySections.map((section) => (
                                 <li key={section.label}>
                                     <div className="dropdown dropdown-hover dropdown-end">
@@ -117,14 +125,6 @@ export default function Navbar() {
                                     </div>
                                 </li>
                             ))}
-                            <li>
-                                <Link
-                                    className="inline-flex items-center rounded-full px-4 py-2.5 text-[0.95rem] font-semibold text-slate-800 transition duration-200 hover:bg-[#f5ec3f] hover:text-slate-950"
-                                    href="/que-hacemos"
-                                >
-                                    ¿Qué hacemos?
-                                </Link>
-                            </li>
                             <li>
                                 <Link
                                     className="inline-flex items-center rounded-full px-4 py-2.5 text-[0.95rem] font-semibold text-slate-800 transition duration-200 hover:bg-[#f5ec3f] hover:text-slate-950"

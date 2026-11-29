@@ -12,7 +12,7 @@ export default function CarouselTestimonios() {
   const slides = testimonios
     .filter((testimonio) => !testimonio.terminado)
     .map((testimonio, index) => ({
-      code: `Testimonio ${String(index + 1).padStart(2, '0')}`,
+      code: `Historia de impacto ${index + 1}`,
       title: testimonio.nombre,
       description: testimonio.descripcion || testimonio.objetivo,
       img: testimonio.img_portada,
@@ -46,8 +46,8 @@ export default function CarouselTestimonios() {
     <section className="carousel-section px-4 sm:px-6 lg:px-20 py-10 bg-[#2c439c]">
       <div className="mb-6 flex items-end justify-between gap-4">
         <div>
-          <p className="carousel-kicker">Testimonios destacados</p>
-          <h2 className="carousel-title">Conoce algunas de nuestras iniciativas</h2>
+          <p className="carousel-kicker">Historias de impacto</p>
+          <h2 className="carousel-title">Conoce alguno de nuestros testimonios</h2>
         </div>
         <div className="hidden sm:flex items-center gap-2 text-sm text-slate-500">
           <span>{String(activeIndex + 1).padStart(2, '0')}</span>
