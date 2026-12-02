@@ -63,7 +63,7 @@ export default function Navbar() {
                                 <li className="pt-2">
                                     <Link
                                         className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#f5ec3f] px-4 py-3 text-sm font-semibold text-slate-950 shadow-[0_10px_24px_rgba(245,236,63,0.35)] transition hover:-translate-y-0.5 hover:bg-[#ebe03f]"
-                                        href="/unete"
+                                        href="/unete/page.js"
                                     >
                                         <HeartHandshake className="h-4 w-4" aria-hidden="true" />
                                         ¡Únete!
