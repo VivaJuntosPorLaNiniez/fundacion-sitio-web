@@ -8,6 +8,7 @@ import ErrorData from "@/components/ui/ErrorData";
 import { AppProvider, useAppStatus } from "@/context/AppContext";
 import '@/app/globals.css';
 
+
 function LayoutWrapper({ children }) {
   const { dbLoading, dbError } = useAppStatus();
   const isBlockingOverlayVisible = dbLoading || dbError;

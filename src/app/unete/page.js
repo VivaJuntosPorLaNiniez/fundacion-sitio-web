@@ -130,7 +130,7 @@ export default function SeccionUnete() {
   return (
     <div className="bg-[#f9f9f8]">
       {/* Móvil: morado liso. Desktop: morado 64% + amarillo 36% */}
-      <section className="bg-[#a24d9b] px-6 pb-40 pt-12 md:bg-[linear-gradient(to_right,#a24d9b_64%,#f4ea3b_64%)] md:pb-44">
+      <section className="bg-[#A3509E] px-6 pb-40 pt-12 md:bg-[linear-gradient(to_right,#A3509E_64%,#F5EB3F_64%)] md:pb-44">
         <div className="mx-auto grid max-w-5xl items-center gap-8 md:grid-cols-[1fr_1.7fr]">
           {/* Texto + botón */}
           <div className="flex flex-col items-center text-center">
