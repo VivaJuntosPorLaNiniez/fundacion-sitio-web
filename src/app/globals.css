@@ -2,13 +2,26 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
-/* theme colors */
-/* amarillo: #f5ec3f */
-/* azul: #2c439c */
-/* verde: #82c341 */
-/* rojo: #ee2e2b */
-/* morado: #a3509e */
-/* rosa: #e13d96 */
+/*****************theme colors colores fuertes***********************+/
+/* amarillo: #F5EB3F */
+/* azul:  #364A9A */
+/* verde: #86C143 */
+/* rojo:  #EE2E2B */
+/* morado: #A3509E */
+/* rosa: #D04598 */
+/* gris: #B5BBD4*/
+/* blanco:  #F9F9F8 */
+
+
+/********************colores pasteles**********************************/
+/* amarillo pastel: #FCFFCC */
+/* azul pastel:    #BADAFF */
+/* verde pastel: #D5FFBB */
+/* morado pastel: ##FFB0FE */
+/* rosa pastel:  #FFB0DA */
+/* salmon o naranja pastel: #FFD7B0 */
+/* gris pastel: #EEEDE7 */
+
 
 html, body {
   background-color: #f2f1ec;
