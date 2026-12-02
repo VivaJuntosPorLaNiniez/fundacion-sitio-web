@@ -58,7 +58,7 @@ import Link from "next/link";
 import { Heart, Users, ChevronRight } from "lucide-react"; 
 
 
-//cranado mi array de objetos para las tarjetas de la sección de únete
+//creanado mi array de objetos para las tarjetas de la sección de únete
 const tarjetas = [
   {
     titulo: "Programa de servicio social",
@@ -71,7 +71,9 @@ const tarjetas = [
     etiqueta: "Sé voluntario",
     descripcion: "Regala tu tiempo y tus ganas de ayudar.",
     boton: "Quiero participar",
+    //###################################################################################
     href: "/formularioVoluntariado",  //enlace de la pagina de voluntarios PENDIENTE
+    //##################################################################################
   },
   {
     titulo: "Socios juntos por la niñez",
@@ -150,6 +152,7 @@ export default function SeccionUnete() {
               fill
               //ancho y alto de la imagen segun el tamaño de la pantalla 
               sizes="(min-width: 768px) 60vw, 100vw"
+              loading="eager"
               className="object-cover"
             />
           </div>
