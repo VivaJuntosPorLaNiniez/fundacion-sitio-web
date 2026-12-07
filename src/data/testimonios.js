@@ -1,47 +1,29 @@
 export const testimonios = [
 	{
-		id: 'bienestar-integral',
-		nombre: 'Bienestar y desarrollo integral',
+		id: 'ninez-empoderada-protegida',
+		nombre: 'Niñez empoderada y protegida',
 		descripcion:
-			'Promoción de los derechos y del desarrollo integral de niñas, niños, adolescentes y sus familias.',
-		objetivo:
-			'Contribuir al bienestar de la niñez y adolescencia mediante acciones participativas que promuevan sus derechos.',
-		img_portada: '/portadas/ninas.jpg',
-		terminado: false,
-		informacionEjemplo: true,
-		objetivosespecificos: [
-			{ descripcion: 'Promover el conocimiento y ejercicio de los derechos de la niñez y adolescencia.' },
-			{ descripcion: 'Impulsar espacios seguros, inclusivos y participativos para su desarrollo.' },
-		],
+			'Fortalecemos las capacidades de niñas, niños y adolescentes para que conozcan sus derechos, desarrollen habilidades para la vida y se conviertan en agentes de cambio dentro de sus comunidades.',
+		img_portada: '/recursos/ninez-empoderada.jpg',
+		historia:
+			'"Cuando la niñez tiene oportunidades para aprender y participar, puede transformar su entorno."\nEunice fortaleció sus conocimientos sobre derechos de la niñez, liderazgo, empatía y seguridad digital. Posteriormente fue elegida para integrar un comité de líderes comunitarios y participó en acciones de sensibilización sobre bullying, promoviendo los derechos de otros niños y niñas en su comunidad.',
 	},
 	{
-		id: 'participacion-comunitaria',
-		nombre: 'Participación y liderazgo comunitario',
+		id: 'familias-fortalecidas',
+		nombre: 'Familias fortalecidas para construir mejores oportunidades',
 		descripcion:
-			'Fortalecimiento de la participación de niñas, niños, adolescentes y comunidades en iniciativas para su bienestar.',
-		objetivo:
-			'Fomentar la participación y el protagonismo de la niñez y adolescencia en sus comunidades.',
-		img_portada: '/portadas/ninas.jpg',
-		terminado: false,
-		informacionEjemplo: true,
-		objetivosespecificos: [
-			'Facilitar espacios de participación y expresión para niñas, niños y adolescentes.',
-			'Promover la colaboración entre familias, comunidades e instituciones.',
-		].map((descripcion) => ({ descripcion })),
+			'Acompañamos a familias mediante procesos de formación, fortalecimiento de capacidades y acceso a oportunidades que contribuyen a mejorar su bienestar y resiliencia.',
+		img_portada: '/recursos/familias-fortalecidas.jpg',
+		historia:
+			'Marisol participó en procesos de formación para fortalecer su emprendimiento familiar, adquiriendo conocimientos en marketing, administración y generación de ingresos. Junto a su nieta desarrolló nuevas habilidades productivas y fortaleció prácticas de crianza positiva y protección infantil, ampliando las oportunidades para toda su familia.',
 	},
 	{
-		id: 'desarrollo-familiar',
-		nombre: 'Desarrollo social y económico familiar',
+		id: 'derechos-futuro',
+		nombre: 'Derechos que abren puertas al futuro',
 		descripcion:
-			'Acciones orientadas al desarrollo social y económico de las familias, con énfasis en la sostenibilidad y la inclusión.',
-		objetivo:
-			'Contribuir al desarrollo de las familias mediante iniciativas sociales y económicas sostenibles.',
-		img_portada: '/portadas/ninas.jpg',
-		terminado: false,
-		informacionEjemplo: true,
-		objetivosespecificos: [
-			'Fortalecer las capacidades y oportunidades de las familias.',
-			'Promover iniciativas que aporten a medios de vida sostenibles.',
-		].map((descripcion) => ({ descripcion })),
+			'Promovemos el acceso a la identidad legal como un paso fundamental para que niñas, niños y adolescentes puedan ejercer plenamente sus derechos y acceder a servicios esenciales.',
+		img_portada: '/recursos/derechos-futuro.jpg',
+		historia:
+			'La familia Flores logró obtener sus partidas de nacimiento tras años de enfrentar limitaciones derivadas de la falta de documentación. Este proceso les permitió acceder a nuevas oportunidades y garantizar derechos fundamentales para su desarrollo.\n"Ahora cuento con mi partida de nacimiento. Puedo participar en actividades escolares y seguir construyendo mi futuro."',
 	},
 ];

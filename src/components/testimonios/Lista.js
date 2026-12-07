@@ -1,13 +1,11 @@
 import Link from 'next/link';
 
 export default function ListaDeslizante({ testimonios = [] }) {
-    const testimoniosActivos = testimonios.filter((testimonio) => testimonio.terminado === false);
-
     return (
         <div className="overflow-y-auto py-4">
             <div className="flex flex-col gap-6 px-2">
-                {testimoniosActivos.length > 0 ? (
-                    testimoniosActivos.map((testimonio, index) => (
+                {testimonios.length > 0 ? (
+                    testimonios.map((testimonio, index) => (
                         <div
                             key={testimonio.id ?? `${testimonio.nombre}-${index}`}
                             className="card mx-0 bg-white shadow-xl border border-slate-100 overflow-hidden md:card-side"
@@ -15,7 +13,7 @@ export default function ListaDeslizante({ testimonios = [] }) {
                             <figure className="w-full h-48 md:w-80 md:h-auto shrink-0 bg-slate-100">
                                 <img
                                     src={testimonio.img_portada}
-                                    alt={testimonio.nombre ?? 'Imagen de proyecto'}
+                                    alt={testimonio.nombre ?? 'Imagen de testimonio'}
                                     className="h-full w-full object-cover"
                                 />
                             </figure>
@@ -23,14 +21,14 @@ export default function ListaDeslizante({ testimonios = [] }) {
                             <div className="card-body p-5">
                                 <div className="flex items-center justify-between gap-3">
                                     <div className="flex items-center gap-3">
-                                        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-sm font-semibold">
-                                            Información de ejemplo
+                                        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#2c439c]/10 text-[#2c439c] text-sm font-semibold">
+                                            Historia {index + 1}
                                         </span>
                                     </div>
                                 </div>
                                 <h2 className="card-title text-slate-900 mt-1">{testimonio.nombre}</h2>
                                 <p className="text-sm text-slate-600 leading-6 line-clamp-4">
-                                    {testimonio.objetivo}
+                                    {testimonio.descripcion}
                                 </p>
 
                                 <div className="card-actions justify-end mt-3">
