@@ -55,19 +55,35 @@ backgroundPosition: "center",
 
 import Image from "next/image";
 import Link from "next/link";
-import { Heart, Users, ChevronRight } from "lucide-react"; 
+import { Heart, ChevronRight } from "lucide-react";
+
+function IconoDosPersonas() {
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      width="80"
+      height="80"
+      fill="none"
+      stroke="#dc2626"
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-label="Dos personas"
+    >
+      <circle cx="34" cy="28" r="12" />
+      <circle cx="66" cy="28" r="12" />
+      <path d="M12 82V61c0-13 9-21 22-21s22 8 22 21v21" />
+      <path d="M44 82V61c0-13 9-21 22-21s22 8 22 21v21" />
+    </svg>
+  );
+}
 
 
 //creanado mi array de objetos para las tarjetas de la sección de únete
 const tarjetas = [
   {
     titulo: "Programa de servicio social",
-    icono: 
-    //Icono de dos personas tamaño
-    <Users size={72} 
-    //Forma de las dos personas con relleno rojo y borde rojo
-    strokeWidth={1.5} 
-    className="text-red-600" />,
+    icono: <IconoDosPersonas />,
     etiqueta: "Sé voluntario",
     descripcion: "Regala tu tiempo y tus ganas de ayudar.",
     boton: "Quiero participar",
