@@ -27,6 +27,7 @@ const COLORES = {
   },
 };
 const GRIS = "#B5BBD4"; // resto del departamento
+const GRIS_HOVER = "#8E96B4";
 
 
 /* ---------- 3. Verificar nombres correctos respecto al geojson que descargue */
@@ -134,14 +135,10 @@ export default function MapaSanSalvador() {
               const distrito = nombreDe(f);
               const muni = DISTRITO_A_MUNICIPIO[normalizar(distrito)];
               const config = COLORES[muni];
-              const interactivo = Boolean(config);
-              const encendido =
-                interactivo &&
-                activo?.municipio === muni &&
-                activo?.distrito === distrito;
+              const encendido = activo?.distrito === distrito;
               const ubicacion = { municipio: muni, distrito };
 
-              let relleno = GRIS;
+              let relleno = encendido ? GRIS_HOVER : GRIS;
               if (config) {
                 const idx = MUNICIPIOS[muni].findIndex(
                   (d) => normalizar(d) === normalizar(distrito)
